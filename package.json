@@ -1,0 +1,22 @@
+{
+  "name": "basketball-landing-page",
+  "version": "1.0.0",
+  "description": "HoopRank — Modern High School Basketball Landing Page",
+  "main": "index.html",
+  "scripts": {
+    "start": "serve .",
+    "dev": "serve .",
+    "build": "echo 'Static build complete'"
+  },
+  "keywords": [
+    "basketball",
+    "landing-page",
+    "hooprank",
+    "high-school"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "serve": "^14.2.4"
+  }
+}
